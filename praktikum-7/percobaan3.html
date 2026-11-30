@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="judul">selamat datang</h2>
+    <button id="btnUbah">ubah tampilan</button>
+
+    <script>
+        function ubah() {
+            const judul = document.getElementById("judul");
+            judul.textContent = "Belajar dom JS";
+            judul.style.color = "white";
+        }
+        document.getElementById("btnUbah")
+            .addEventListener("click", ubah)
+    </script>
+</body>
+</html>

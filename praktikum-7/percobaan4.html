@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>form sapaan</h2>
+    <input id="nama" type="text" placeholder="ketik nama">
+    <p id="pesan">silahkan isi nama</p>
+
+    <script>
+        const inputnama= document.querySelector("#nama");
+        const pesan = document.querySelector("#pesan");
+        function sapa() {
+            const nama = inputnama.value.trim();
+            pesan.textContent = nama === ""?
+            "silahkan isi nama": "halo, " + nama + "!";
+        }
+
+        inputnama.addEventListener("input", sapa);
+    </script>
+</body>
+</html>
